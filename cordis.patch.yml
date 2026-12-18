@@ -1,0 +1,7 @@
+# dsh-plugin-dek: local-side companion plugin.
+# remoteMemoryPrompt is the optional remote-memory-prompt feature switch.
+- insert:
+    - id: dsh-plugin-dek
+      name: dsh-plugin-dek
+      config:
+        remoteMemoryPrompt: false

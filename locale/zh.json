@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-plugin-dek",
+    "description": "本地配套插件。可选的 remote-memory-prompt 会在发给 remote main 的消息前自动加入重读经验库与任务状态的门控提示。"
+  }
+}

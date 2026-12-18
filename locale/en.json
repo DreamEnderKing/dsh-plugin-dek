@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-plugin-dek",
+    "description": "Local companion plugin. The optional remote-memory-prompt feature prepends a memory-reading gate to messages sent to remote main."
+  }
+}
